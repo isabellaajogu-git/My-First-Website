@@ -1,0 +1,66 @@
+/* Reset & base styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: lightgray;
+  color: black;
+}
+
+/* Main container */
+main {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+/* Headings */
+h1 {
+  color: Navyblue;
+  font-size: 40px;
+}
+
+h2 {
+  color: darkred;
+  margin-top: 30px;
+}
+
+h3 {
+  color: green;
+}
+
+/* Image styling */
+img {
+  width: 250px;
+  border-radius: 20px;
+  border: 3px solid black;
+  margin: 20px 0;
+}
+
+/* Paragraphs */
+p {
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+/* Button link */
+a {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 25px;
+  background-color: green;
+  color: black;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+a:hover {
+  background-color: pink;
+  transform: scale(1.5);
+}
